@@ -194,7 +194,7 @@ export async function startOmniBridge(options = {}) {
   });
 
   app.get('/health', (_req, res) => {
-    res.json({ ok: true, name: 'gemini-local-bridge', version: '1.0.0', port: activePort, tools: allTools.length });
+    res.json({ ok: true, name: 'gemini-local-bridge', version: '1.0.1', port: activePort, tools: allTools.length });
   });
 
   app.all('/mcp', authorize, express.json({ limit: '4mb' }), async (req, res) => {
@@ -205,7 +205,7 @@ export async function startOmniBridge(options = {}) {
     }
 
     const server = new Server(
-      { name: 'gemini-local-bridge', version: '1.0.0' },
+      { name: 'gemini-local-bridge', version: '1.0.1' },
       {
         capabilities: { tools: {} },
         instructions: [
