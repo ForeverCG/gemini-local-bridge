@@ -40,7 +40,7 @@ flowchart LR
 ### 1. 检查设备和网页账号
 
 - **电脑**需要 Windows 10/11 x64。工作台依赖 WebView2 Runtime，基础桥服务使用 Node.js 22.13 或更高版本。如果系统缺 WebView2，请使用[微软官方安装程序](https://developer.microsoft.com/microsoft-edge/webview2/)，再打开客户端。
-- **网页账号**需要有创建自定义 MCP 的权限。入口随平台、套餐和工作区配置变化。下载前可先打开[Gemini 连接器页](https://gemini.google.com/apps)确认有添加入口，或查看[平台官方说明](https://support.google.com/gemini/answer/17209137?hl=en)。
+- **网页账号**需要有创建自定义 MCP 的权限。入口随平台、套餐和工作区配置变化。Google 当前的官方说明要求美国地区、年满 18 岁、个人 Google 账号和开启 Gemini 活动记录，并注明自定义连接目前面向英文界面。下载前可先打开[Gemini 连接器页](https://gemini.google.com/apps)确认有添加入口，或查看[平台官方说明](https://support.google.com/gemini/answer/17209137?hl=en)。
 - **联网**用于按需下载运行依赖，以及网页连接时使用的 HTTPS 通道。设备由学校或公司管理时，请遵循其安装和数据规则。
 
 ### 2. 下载并完整解压
@@ -76,9 +76,9 @@ flowchart LR
 
 下面的网页步骤由你本人完成。
 
-1. 打开 [Gemini「连接器」](https://gemini.google.com/apps)。繁中界面也可从「顯示更多 → 自訂 → 連接器」进入。
-2. 点「＋ 自訂」，打开添加连接的表单。
-3. 为连接命名，例如「Gemini 本地桥」，粘贴 Gemini 版工作台复制的完整 MCP 地址，按页面提示建立连接。
+1. 打开 [Gemini「连接器」](https://gemini.google.com/apps)。英文界面可从「Settings → Connected Apps」进入，部分界面先进入「Personal Intelligence」。如果你的繁中界面已经开放该入口，可从「顯示更多 → 自訂 → 連接器」进入。
+2. 在「Custom apps」找到添加链接的输入框。已创建过连接时点添加按钮。若界面显示「＋ 自訂」，点它打开表单。
+3. 粘贴 Gemini 版工作台复制的完整 MCP 地址。若页面要求名称，可填「Gemini 本地桥」。点「下一步」（Next），按页面提示继续。
 4. 浏览器打开本地桥的授权页后，先核对域名和当前工作台的接入地址。在工作台「Owner 授权密码」旁点「复制」，粘贴到该授权页，再点「批准连接」。这一步用来允许网页端访问你的桥。请勿把密码贴进聊天、截图或报障内容。
 
 ### 3. 用一次真实读取确认
